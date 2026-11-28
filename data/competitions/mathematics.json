@@ -3206,5 +3206,313 @@
       "on": "2026-11-27"
     },
     "valid_till": "2027-05-27"
+  },
+  {
+    "id": "math-kangaroo-usa",
+    "name": "Math Kangaroo USA Individual Competition",
+    "organizer": "Math Kangaroo USA, NFP",
+    "organizer_url": "https://mathkangaroo.org/mks/",
+    "category": "mathematics",
+    "subjects": [
+      "mathematics",
+      "problem solving"
+    ],
+    "description": "A one-hour multiple-choice math contest taken once a year, on the third Thursday of March, by students in grades 1 to 12 at registered local centers. Students answer 24 questions (grades 1 to 4) or 30 questions (grades 5 and up) and receive individual awards and rankings.",
+    "format": "in_person",
+    "age_min": 6,
+    "age_max": 18,
+    "participation": "individual",
+    "region": "US",
+    "fee": {
+      "amount": 18,
+      "currency": "USD"
+    },
+    "prize": "Individual rankings, certificates, medals and awards, with national and state level winners listed.",
+    "official_url": "https://mathkangaroo.org/mks/math-kangaroo-competition/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Registration opens",
+        "date": "2026-09-15",
+        "type": "registration_open",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://mathkangaroo.org/mks/"
+      },
+      {
+        "label": "Regular registration ends ($18 per student)",
+        "date": "2026-12-31",
+        "type": "registration_close",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://mathkangaroo.org/mks/faqs/about-the-test/"
+      },
+      {
+        "label": "Late registration ends ($35 per student)",
+        "date": "2027-02-01",
+        "type": "deadline",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://mathkangaroo.org/mks/faqs/about-the-test/"
+      },
+      {
+        "label": "Math Kangaroo 2027 competition day (third Thursday of March)",
+        "date": "2027-03-18",
+        "type": "round",
+        "timezone": "UTC-4",
+        "estimated": true,
+        "source_url": "https://mathkangaroo.org/mks/faqs/about-the-test/"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-04-01"
+  },
+  {
+    "id": "international-logic-olympiad",
+    "name": "International Logic Olympiad (ILO)",
+    "organizer": "Luminas, with Stanford University",
+    "organizer_url": "https://www.logicolympiad.org/about/about-ilo",
+    "category": "mathematics",
+    "subjects": [
+      "logic",
+      "mathematics",
+      "problem solving"
+    ],
+    "description": "A two-round logic contest for students aged 11 to 18, with a Junior division and a Senior division. Questions cover sets, set operations and symbolic reasoning at a high school algebra level, and the final round is held on the Stanford campus.",
+    "format": "hybrid",
+    "age_min": 11,
+    "age_max": 18,
+    "participation": "individual",
+    "region": "international",
+    "fee": {
+      "amount": 50,
+      "currency": "USD"
+    },
+    "official_url": "https://www.logicolympiad.org/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Financial aid application deadline",
+        "date": "2027-02-17",
+        "type": "deadline",
+        "timezone": "UTC-8",
+        "estimated": false,
+        "source_url": "https://www.logicolympiad.org/senior/overview/registration"
+      },
+      {
+        "label": "Registration closes",
+        "date": "2027-03-21",
+        "type": "registration_close",
+        "timezone": "UTC-8",
+        "estimated": false,
+        "source_url": "https://www.logicolympiad.org/senior/overview/registration"
+      },
+      {
+        "label": "Senior preliminary round (Junior round is April 10 or 11)",
+        "date": "2027-04-17",
+        "type": "round",
+        "timezone": "UTC-8",
+        "estimated": false,
+        "source_url": "https://www.logicolympiad.org/junior/overview/registration"
+      },
+      {
+        "label": "Final round at Stanford University (starts)",
+        "date": "2027-06-29",
+        "type": "round",
+        "timezone": "UTC-8",
+        "estimated": false,
+        "source_url": "https://www.logicolympiad.org/senior/overview/registration"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-05-28",
+    "prize": "Winners recognised at the final round at Stanford University; prize amounts are not published."
+  },
+  {
+    "id": "islp-international-poster-competition",
+    "name": "ISLP International Statistical Poster Competition 2026-2027",
+    "organizer": "International Statistical Literacy Project (ISLP), IASE and ISI",
+    "organizer_url": "https://iase-web.org/islp/",
+    "subjects": [
+      "statistics",
+      "data analysis",
+      "science communication"
+    ],
+    "description": "Teams of one to five students design a one-sheet poster that uses, analyses and interprets statistics, judged first in national rounds and then internationally. There are categories for ages 9 to 12, 13 to 15, 16 to 18 and for pre-undergraduate university students, and registration is free.",
+    "format": "hybrid",
+    "age_min": 9,
+    "age_max": 18,
+    "participation": "individual_or_team",
+    "region": "international",
+    "fee": {
+      "amount": 0,
+      "currency": "EUR"
+    },
+    "prize": "EUR 400, 300 and 200 per group for the top three in each secondary category",
+    "official_url": "https://iase-web.org/islp-poster-competition-2026-2027",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Poster preparation and registration opened",
+        "date": "2026-02-01",
+        "type": "registration_open",
+        "timezone": "UTC+0",
+        "estimated": false,
+        "source_url": "https://iase-web.org/sites/default/files/2026-02/Timetable%202026-2027_English.pdf"
+      },
+      {
+        "label": "Closing date for posters to country coordinators",
+        "date": "2027-03-14",
+        "type": "deadline",
+        "timezone": "UTC+0",
+        "estimated": false,
+        "source_url": "https://iase-web.org/sites/default/files/2026-04/Rules%202026-2027_English_2.pdf"
+      },
+      {
+        "label": "International judging (online meeting, May 2027, exact day not published)",
+        "date": "2027-05-15",
+        "type": "round",
+        "timezone": "UTC+0",
+        "estimated": true,
+        "source_url": "https://iase-web.org/sites/default/files/2026-02/Timetable%202026-2027_English.pdf"
+      },
+      {
+        "label": "International winners announced at the ISI World Statistics Congress, Lusaka (11 to 15 July 2027)",
+        "date": "2027-07-11",
+        "type": "ceremony",
+        "timezone": "UTC+2",
+        "estimated": true,
+        "source_url": "https://iase-web.org/islp-poster-competition-2026-2027"
+      }
+    ],
+    "valid_till": "2027-05-27",
+    "category": "mathematics",
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-27"
+    }
+  },
+  {
+    "id": "matematicky-klokan-slovakia",
+    "name": "Matematický klokan (Slovakia)",
+    "organizer": "Talentída, n. o.",
+    "organizer_url": "https://talentida.sk/",
+    "subjects": [
+      "mathematics",
+      "problem solving"
+    ],
+    "description": "The Slovak round of the international Kangaroo contest, a 60-minute multiple-choice test for pupils from Grade 1 of primary school to the final years of secondary school, organised in 13 grade categories. Schools register pupils through a school coordinator and pay a per-pupil entry fee.",
+    "format": "in_person",
+    "age_min": 6,
+    "age_max": 19,
+    "participation": "individual",
+    "region": "SK",
+    "fee": {
+      "amount": 5,
+      "currency": "EUR"
+    },
+    "prize": "Diploma and a gift for every participant, extra prizes for successful solvers",
+    "official_url": "https://talentida.sk/matematickyklokan/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Pupils register with the school coordinator (estimated from the 2026 calendar)",
+        "date": "2027-02-11",
+        "type": "registration_close",
+        "timezone": "UTC+1",
+        "estimated": true,
+        "source_url": "https://talentida.sk/matematickyklokan/kalendar-sutaze/"
+      },
+      {
+        "label": "Contest day (estimated from the 2026 calendar, held in late March)",
+        "date": "2027-03-24",
+        "type": "round",
+        "timezone": "UTC+1",
+        "estimated": true,
+        "source_url": "https://talentida.sk/matematickyklokan/kalendar-sutaze/"
+      },
+      {
+        "label": "Final results published (estimated from the 2026 calendar)",
+        "date": "2027-04-23",
+        "type": "results",
+        "timezone": "UTC+2",
+        "estimated": true,
+        "source_url": "https://talentida.sk/matematickyklokan/kalendar-sutaze/"
+      }
+    ],
+    "valid_till": "2027-04-30",
+    "category": "mathematics",
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-27"
+    }
+  },
+  {
+    "id": "swiss-mathematical-olympiad",
+    "name": "Swiss Mathematical Olympiad",
+    "organizer": "Swiss Mathematical Olympiad (Swiss Olympiad in Mathematics)",
+    "organizer_url": "https://mathematical.olympiad.ch/en/",
+    "category": "mathematics",
+    "subjects": [
+      "mathematics",
+      "number theory",
+      "combinatorics",
+      "geometry"
+    ],
+    "description": "A multi-round proof-based mathematics contest for school students in Switzerland and Liechtenstein, starting with an online first round in September and ending with a final camp in March. Medallists enter the selection for the International Mathematical Olympiad and other international events.",
+    "format": "hybrid",
+    "age_min": 12,
+    "age_max": 19,
+    "participation": "individual",
+    "region": "CH",
+    "fee": {
+      "amount": 0,
+      "currency": "CHF"
+    },
+    "prize": "Medals for the 12 best finalists and a selection round for international events",
+    "official_url": "https://mathematical.olympiad.ch/en/participate",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Second round exam (first Saturday after the December preparation meeting, estimated)",
+        "date": "2026-12-12",
+        "type": "round",
+        "timezone": "UTC+1",
+        "estimated": true,
+        "source_url": "https://mathematical.olympiad.ch/en/participate"
+      },
+      {
+        "label": "Final round and camp exam (estimated, held in March)",
+        "date": "2027-03-27",
+        "type": "round",
+        "timezone": "UTC+1",
+        "estimated": true,
+        "source_url": "https://mathematical.olympiad.ch/en/participate"
+      },
+      {
+        "label": "Awards ceremony at MO-Day, ETH Zurich (estimated, early April)",
+        "date": "2027-04-03",
+        "type": "ceremony",
+        "timezone": "UTC+2",
+        "estimated": true,
+        "source_url": "https://mathematical.olympiad.ch/en/faq"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-27"
+    },
+    "valid_till": "2027-04-03"
   }
 ]
