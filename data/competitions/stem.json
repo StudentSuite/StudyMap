@@ -6402,5 +6402,144 @@
       "on": "2026-11-27"
     },
     "valid_till": "2027-05-15"
+  },
+  {
+    "id": "australian-stockholm-junior-water-prize",
+    "name": "Australian Stockholm Junior Water Prize",
+    "organizer": "Australian Water Association",
+    "organizer_url": "https://www.awa.asn.au/",
+    "category": "stem",
+    "subjects": [
+      "water science",
+      "environmental science",
+      "engineering"
+    ],
+    "description": "The Australian national round of the Stockholm Junior Water Prize, for school students who have completed a water-related science or technology project. Entrants submit a paper and a three-minute video pitch, and the national winner is sent to the international final in Stockholm.",
+    "format": "hybrid",
+    "age_min": 15,
+    "age_max": 20,
+    "participation": "individual_or_team",
+    "region": "AU",
+    "fee": {
+      "amount": 0,
+      "currency": "AUD"
+    },
+    "prize": "Certificate for every entrant; the national winner receives a trophy, travel to the Ozwater awards dinner and a trip to the international final in Stockholm",
+    "official_url": "https://www.awa.asn.au/asjwp",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Submissions due",
+        "date": "2027-02-26",
+        "type": "deadline",
+        "timezone": "UTC+11",
+        "estimated": false,
+        "source_url": "https://na.eventscloud.com/eSites/886079/Homepage"
+      },
+      {
+        "label": "Shortlisted finalists present to the national jury (March 2027)",
+        "date": "2027-03-15",
+        "type": "round",
+        "timezone": "UTC+11",
+        "estimated": true,
+        "source_url": "https://www.awa.asn.au/asjwp"
+      },
+      {
+        "label": "National winner announced at the Australian Water Awards (May 2027)",
+        "date": "2027-05-15",
+        "type": "ceremony",
+        "timezone": "UTC+10",
+        "estimated": true,
+        "source_url": "https://www.awa.asn.au/asjwp"
+      },
+      {
+        "label": "International final at World Water Week, Stockholm (August 2027)",
+        "date": "2027-08-15",
+        "type": "ceremony",
+        "timezone": "UTC+2",
+        "estimated": true,
+        "source_url": "https://www.awa.asn.au/asjwp"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-27"
+    },
+    "valid_till": "2027-05-27"
+  },
+  {
+    "id": "uk-rocketry-challenge",
+    "name": "UK Rocketry Challenge (UKROC)",
+    "organizer": "ADS Group",
+    "organizer_url": "https://www.adsgroup.org.uk/",
+    "category": "stem",
+    "subjects": [
+      "rocketry",
+      "aerospace",
+      "physics",
+      "engineering"
+    ],
+    "description": "Teams of three to six students aged 11 to 18 design, build and launch a model rocket that carries two raw eggs to a target altitude and flight time without breaking them. Teams qualify at one of nine regional launch events, the best 20 meet at a national final, and the winner flies to the International Final against teams from the USA, Japan, Ukraine and France.",
+    "format": "in_person",
+    "age_min": 11,
+    "age_max": 18,
+    "participation": "team",
+    "region": "GB",
+    "fee": {
+      "amount": 0,
+      "currency": "GBP"
+    },
+    "prize": "The UK winning team has its travel and accommodation covered to the International Final at the Paris Air Show in June 2027",
+    "official_url": "https://www.ukroc.com/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Registration deadline",
+        "date": "2026-12-31",
+        "type": "deadline",
+        "timezone": "UTC+0",
+        "estimated": false,
+        "source_url": "https://www.ukroc.com/registration/"
+      },
+      {
+        "label": "Scottish regional, Kinross",
+        "date": "2027-03-19",
+        "type": "round",
+        "timezone": "UTC+0",
+        "estimated": false,
+        "source_url": "https://www.ukroc.com/registration/"
+      },
+      {
+        "label": "South West regional, Chippenham",
+        "date": "2027-04-17",
+        "type": "round",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://www.ukroc.com/registration/"
+      },
+      {
+        "label": "UK National Final, Buckminster",
+        "date": "2027-04-30",
+        "type": "round",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://www.ukroc.com/registration/"
+      },
+      {
+        "label": "International Final, Paris Air Show",
+        "date": "2027-06-17",
+        "type": "round",
+        "timezone": "UTC+2",
+        "estimated": false,
+        "source_url": "https://www.ukroc.com/about-ukroc/"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-05-15"
   }
 ]

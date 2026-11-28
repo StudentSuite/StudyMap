@@ -824,5 +824,197 @@
       "on": "2026-11-26"
     },
     "valid_till": "2027-05-26"
+  },
+  {
+    "id": "tsl-international-student-competition",
+    "name": "TSL International Student Competition",
+    "organizer": "Trust for Sustainable Living",
+    "organizer_url": "https://trustforsustainableliving.org/",
+    "category": "interdisciplinary",
+    "subjects": [
+      "sustainability",
+      "climate science",
+      "oceans",
+      "creative media",
+      "essay"
+    ],
+    "description": "An annual sustainability competition open to students aged 7 to 18 worldwide, with a different global theme each year. The 2027 theme is Navigating El Nino, and entries can be essays, art, music, video, podcasts or other formats. Top entrants from each country are invited to the International Student Debates.",
+    "format": "online",
+    "age_min": 7,
+    "age_max": 18,
+    "participation": "individual",
+    "region": "international",
+    "fee": {
+      "amount": 0,
+      "currency": "GBP"
+    },
+    "prize": "Grand Prize GBP 1000 and a trophy (plus GBP 500 for the school); Runner Up GBP 500 and a trophy (plus GBP 250 for the school)",
+    "official_url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "2027 competition opens for registration",
+        "date": "2026-09-10",
+        "type": "registration_open",
+        "timezone": "UTC",
+        "estimated": false,
+        "source_url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate/how-to-enter"
+      },
+      {
+        "label": "Final deadline for all entries",
+        "date": "2027-03-01",
+        "type": "deadline",
+        "timezone": "UTC",
+        "estimated": false,
+        "source_url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate/how-to-enter"
+      },
+      {
+        "label": "Finalists and Honourable Mentions announced",
+        "date": "2027-05-01",
+        "type": "results",
+        "timezone": "UTC",
+        "estimated": false,
+        "source_url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate/how-to-enter"
+      },
+      {
+        "label": "International Student Debates and Awards, secondary age group",
+        "date": "2027-07-02",
+        "type": "ceremony",
+        "timezone": "UTC",
+        "estimated": false,
+        "source_url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate/how-to-enter"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-27"
+    },
+    "valid_till": "2027-05-27"
+  },
+  {
+    "id": "i-live-by-the-sea-youth-contest",
+    "name": "I Live by the Sea International Youth Photo and Film Contest",
+    "organizer": "Today We Have",
+    "organizer_url": "https://todaywehave.com",
+    "category": "interdisciplinary",
+    "subjects": [
+      "marine science",
+      "ocean literacy",
+      "photography",
+      "film",
+      "conservation"
+    ],
+    "description": "Young people send one photo or one short film with a text about what their sea means to them, covering marine issues from local to global. Entries are judged in four age groups and the best works are exhibited, with winners also receiving diplomas.",
+    "format": "online",
+    "age_min": 5,
+    "age_max": 21,
+    "participation": "individual_or_team",
+    "region": "international",
+    "fee": {
+      "amount": 0,
+      "currency": "EUR"
+    },
+    "prize": "Diplomas for winners and an exhibition of the best works",
+    "official_url": "https://todaywehave.com/contest",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Entries accepted under the contest instructions (2026 rules)",
+        "date": "2027-04-01",
+        "type": "registration_open",
+        "timezone": "UTC+2",
+        "estimated": true,
+        "source_url": "https://todaywehave.com/wp-content/uploads/2026/02/Instructions-2026.pdf"
+      },
+      {
+        "label": "Submission deadline (2027 edition not yet announced; estimated from the 12 May 2026 deadline)",
+        "date": "2027-05-12",
+        "type": "deadline",
+        "timezone": "UTC+2",
+        "estimated": true,
+        "source_url": "https://todaywehave.com/contest"
+      },
+      {
+        "label": "Results announced on World Oceans Day (estimated from the 8 June 2026 announcement)",
+        "date": "2027-06-08",
+        "type": "results",
+        "timezone": "UTC+2",
+        "estimated": true,
+        "source_url": "https://todaywehave.com/results-i-live-by-the-sea-contest-2026"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-05-28"
+  },
+  {
+    "id": "infomatrix-world-finals",
+    "name": "Infomatrix World Finals",
+    "organizer": "Infomatrix",
+    "organizer_url": "https://www.infomatrix.ro/",
+    "category": "interdisciplinary",
+    "subjects": [
+      "computer science",
+      "robotics",
+      "mechatronics",
+      "hackathon"
+    ],
+    "description": "An international project competition in software, robotics and IT for school students, with ten categories such as software development, mechatronics, line follower and sumo robots, and a high school hackathon. Projects are submitted online and finalists present live at the World Finals in Bucharest. Countries with a national partner contest must enter through that partner.",
+    "format": "in_person",
+    "age_min": 7,
+    "age_max": 18,
+    "participation": "individual_or_team",
+    "region": "international",
+    "fee": {
+      "amount": 50,
+      "currency": "EUR"
+    },
+    "prize": "Cash prizes of EUR 400, 300 and 200 per project in each category (doubled for hackathon and CreAIthon), plus medals",
+    "official_url": "https://www.infomatrix.ro/guide/regulations.html",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Registration opens",
+        "date": "2027-01-01",
+        "type": "registration_open",
+        "timezone": "UTC+2",
+        "estimated": false,
+        "source_url": "https://www.infomatrix.ro/"
+      },
+      {
+        "label": "Submission deadline (documentation, source code, demo video)",
+        "date": "2027-03-15",
+        "type": "deadline",
+        "timezone": "UTC+2",
+        "estimated": false,
+        "source_url": "https://www.infomatrix.ro/"
+      },
+      {
+        "label": "Finalists announced",
+        "date": "2027-03-20",
+        "type": "results",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://www.infomatrix.ro/"
+      },
+      {
+        "label": "World Finals, Bucharest (27-31 May)",
+        "date": "2027-05-27",
+        "type": "round",
+        "timezone": "UTC+3",
+        "estimated": false,
+        "source_url": "https://www.infomatrix.ro/guide/awards.html"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-05-28"
   }
 ]
