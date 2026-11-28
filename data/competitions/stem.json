@@ -6098,5 +6098,309 @@
       "on": "2026-11-27"
     },
     "valid_till": "2027-05-27"
+  },
+  {
+    "id": "jmu-brain-bee",
+    "name": "JMU Brain Bee",
+    "organizer": "Center for STEM Education and Outreach, James Madison University",
+    "organizer_url": "https://www.jmu.edu/stemcenter/",
+    "category": "stem",
+    "subjects": [
+      "neuroscience",
+      "biology"
+    ],
+    "description": "A regional Brain Bee held at James Madison University in Harrisonburg, Virginia, where students answer neuroscience questions drawn from the free Brain Facts book and visit the university's neuroscience labs. The winner is invited to the USA National Brain Bee, and entry is free.",
+    "format": "in_person",
+    "age_min": 13,
+    "age_max": 19,
+    "participation": "individual",
+    "region": "US",
+    "fee": {
+      "amount": 0,
+      "currency": "USD"
+    },
+    "prize": "Winner invited to the USA National Brain Bee; free JMU Neuroscience T-shirt for all participants",
+    "official_url": "https://www.jmu.edu/stemcenter/programs/annual-events/brain-bee.shtml",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Registration opens (8:00 AM EST)",
+        "date": "2026-12-01",
+        "type": "registration_open",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://www.jmu.edu/stemcenter/programs/annual-events/brain-bee.shtml"
+      },
+      {
+        "label": "JMU Brain Bee 2027",
+        "date": "2027-02-13",
+        "type": "round",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://www.jmu.edu/stemcenter/programs/index.shtml"
+      },
+      {
+        "label": "Back-up date for inclement weather",
+        "date": "2027-02-27",
+        "type": "round",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://www.jmu.edu/stemcenter/programs/annual-events/brain-bee.shtml"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-02-27"
+  },
+  {
+    "id": "uk-biology-challenge",
+    "name": "Biology Challenge (UKBC)",
+    "organizer": "UK Biology Competitions (UKBC)",
+    "organizer_url": "https://ukbiologycompetitions.org/",
+    "category": "stem",
+    "subjects": [
+      "biology"
+    ],
+    "description": "A school-entered biology competition made of two 25-minute multiple-choice papers sat online under staff supervision. It is open to Y9/Y10 students in England and Wales, Y10/Y11 in Northern Ireland, S2/S3 in Scotland and equivalent year groups elsewhere. Schools in the UK enter free; schools in other countries pay 50 GBP per school.",
+    "format": "online",
+    "age_min": 13,
+    "age_max": 15,
+    "participation": "individual",
+    "region": "GB",
+    "fee": {
+      "amount": 0,
+      "currency": "GBP"
+    },
+    "prize": "E-certificates in Gold, Silver, Bronze, Highly Commended, Commended and Participation categories",
+    "official_url": "https://ukbiologycompetitions.org/biology-challenge/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "School registration opens",
+        "date": "2027-02-23",
+        "type": "registration_open",
+        "timezone": "UTC+0",
+        "estimated": false,
+        "source_url": "https://ukbiologycompetitions.org/biology-challenge/"
+      },
+      {
+        "label": "Exam window opens",
+        "date": "2027-04-28",
+        "type": "round",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://ukbiologycompetitions.org/?p=34"
+      },
+      {
+        "label": "Exam window closes",
+        "date": "2027-05-12",
+        "type": "deadline",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://ukbiologycompetitions.org/biology-challenge/"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-05-12"
+  },
+  {
+    "id": "uk-intermediate-biology-olympiad",
+    "name": "Intermediate Biology Olympiad (UKBC)",
+    "organizer": "UK Biology Competitions (UKBC)",
+    "organizer_url": "https://ukbiologycompetitions.org/",
+    "category": "stem",
+    "subjects": [
+      "biology"
+    ],
+    "description": "A school-entered online biology contest of two 35-minute papers for students in the first year of post-16 education (Y12 in England and Wales, Y13 in Northern Ireland, S5 in Scotland, or equivalent elsewhere). Paper 1 covers topics met at GCSE and early A level and Paper 2 stresses problem solving. UK schools enter free; schools in other countries pay 50 GBP per school.",
+    "format": "online",
+    "age_min": 16,
+    "age_max": 17,
+    "participation": "individual",
+    "region": "GB",
+    "fee": {
+      "amount": 0,
+      "currency": "GBP"
+    },
+    "prize": "E-certificates in Gold, Silver, Bronze, Highly Commended, Commended and Participation categories",
+    "official_url": "https://ukbiologycompetitions.org/intermediate-biology-olympiad/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "School registration opens",
+        "date": "2027-04-17",
+        "type": "registration_open",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://ukbiologycompetitions.org/intermediate-biology-olympiad/"
+      },
+      {
+        "label": "Exam window opens",
+        "date": "2027-06-04",
+        "type": "round",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://ukbiologycompetitions.org/?p=198"
+      },
+      {
+        "label": "Exam window closes",
+        "date": "2027-06-18",
+        "type": "deadline",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://ukbiologycompetitions.org/intermediate-biology-olympiad/"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-05-28"
+  },
+  {
+    "id": "young-environmentalist-awards-ireland",
+    "name": "Young Environmentalist Awards (ECO-UNESCO)",
+    "organizer": "ECO-UNESCO",
+    "organizer_url": "https://ecounesco.ie/",
+    "category": "stem",
+    "subjects": [
+      "environmental science",
+      "ecology",
+      "biodiversity",
+      "climate"
+    ],
+    "description": "A free all-Ireland programme in which groups of 2 to 25 young people aged 10 to 18 design and carry out an environmental action project, then submit it for judging. Shortlisted groups pitch at regional semi-finals and finalists present at a national showcase. Groups choose from 11 environmental themes tied to the UN Sustainable Development Goals.",
+    "format": "hybrid",
+    "age_min": 10,
+    "age_max": 18,
+    "participation": "team",
+    "region": "IE",
+    "fee": {
+      "amount": 0,
+      "currency": "EUR"
+    },
+    "prize": "National awards by category plus a Mentor of the Year award",
+    "official_url": "https://ecounesco.ie/young-environmentalist-awards/about/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Last day to register",
+        "date": "2026-12-16",
+        "type": "registration_close",
+        "timezone": "UTC+0",
+        "estimated": false,
+        "source_url": "https://ecounesco.ie/young-environmentalist-awards/"
+      },
+      {
+        "label": "Project submission deadline (12pm)",
+        "date": "2027-02-04",
+        "type": "deadline",
+        "timezone": "UTC+0",
+        "estimated": false,
+        "source_url": "https://ecounesco.ie/young-environmentalist-awards/about/"
+      },
+      {
+        "label": "Semi-final ECO-Dens (March/April, exact date not published)",
+        "date": "2027-04-15",
+        "type": "round",
+        "timezone": "UTC+1",
+        "estimated": true,
+        "source_url": "https://ecounesco.ie/young-environmentalist-awards/eco-dens/"
+      },
+      {
+        "label": "Showcase and awards ceremony (May, exact date not published)",
+        "date": "2027-05-12",
+        "type": "ceremony",
+        "timezone": "UTC+1",
+        "estimated": true,
+        "source_url": "https://ecounesco.ie/young-environmentalist-awards/showcase/"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-28"
+    },
+    "valid_till": "2027-05-28"
+  },
+  {
+    "id": "national-science-bee",
+    "name": "National Science Bee (Varsity and Junior Varsity)",
+    "organizer": "International Academic Competitions (IAC)",
+    "organizer_url": "https://www.iacompetitions.com/",
+    "category": "stem",
+    "subjects": [
+      "science",
+      "general science"
+    ],
+    "description": "A buzzer-based quiz for individual students in the Varsity (grades 11-12) and Junior Varsity (grade 10 and below) divisions, covering science at a grade-appropriate level. Students qualify through an online National Qualifying Exam or a regional tournament, then play at the in-person National Championships in Arlington, Virginia.",
+    "format": "hybrid",
+    "age_min": 13,
+    "age_max": 18,
+    "participation": "individual",
+    "region": "US",
+    "fee": {
+      "amount": 139,
+      "currency": "USD"
+    },
+    "prize": "National champion titles in each division and a route to the International Science Championships",
+    "official_url": "https://iacompetitions.com/vjvsciencebee/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "National Qualifying Score set (Set B exams)",
+        "date": "2027-01-31",
+        "type": "round",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://iacompetitions.com/vjvsciencebee/"
+      },
+      {
+        "label": "National Qualifying Score set (Set A exams)",
+        "date": "2027-02-28",
+        "type": "round",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://iacompetitions.com/vjvsciencebee/"
+      },
+      {
+        "label": "Individual event registration deadline for Nationals (11:59pm EDT)",
+        "date": "2027-04-16",
+        "type": "deadline",
+        "timezone": "UTC-4",
+        "estimated": false,
+        "source_url": "https://iacompetitions.com/national-qualifying-exams-nqes/"
+      },
+      {
+        "label": "National Championships, day 1 (Arlington, VA)",
+        "date": "2027-04-24",
+        "type": "round",
+        "timezone": "UTC-4",
+        "estimated": false,
+        "source_url": "https://iacompetitions.com/vjvsciencebee/"
+      },
+      {
+        "label": "National Championships, playoffs",
+        "date": "2027-04-25",
+        "type": "round",
+        "timezone": "UTC-4",
+        "estimated": false,
+        "source_url": "https://iacompetitions.com/varsity-jv-nationals/"
+      }
+    ],
+    "added_by": "yakew7",
+    "verified": {
+      "by": "yakew7",
+      "on": "2026-11-27"
+    },
+    "valid_till": "2027-05-15"
   }
 ]
