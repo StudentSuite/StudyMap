@@ -672,6 +672,20 @@
     "valid_till": "2026-11-07"
   },
   {
+    "id": "mumbai-sat-08",
+    "name": "Ecole Mondiale World School",
+    "type": "sat_centre",
+    "city": "mumbai",
+    "country": "IN",
+    "lat": 19.11292,
+    "lng": 72.834319,
+    "address": "Gulmohar, Cross Rd Number 9, JVPD Scheme, Juhu, Mumbai, Maharashtra",
+    "gmaps_link": "https://maps.google.com/?q=19.112920,72.834319",
+    "added_by": "anaydhawan",
+    "exam": "SAT",
+    "valid_till": "2027-06-01"
+  },
+  {
     "id": "nagpur-sat-01",
     "name": "Centre Point School (Code: 63196)",
     "type": "sat_centre",
