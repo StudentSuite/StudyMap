@@ -10,6 +10,10 @@ A crowdsourced map of student-important places in cities worldwide: libraries, e
 
 StudyMap puts student-relevant places on one searchable, filterable map.
 
+![A school searched on the StudyMap world map, its pin and its details](docs/media/director-mode.gif)
+
+*The live site, filmed in director mode with [openvidstudio](https://github.com/AnayDhawan/openvidstudio): real captures under a moving camera.*
+
 ![StudyMap map overview](docs/media/map-overview.png)
 
 <details>
