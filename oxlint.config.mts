@@ -53,7 +53,6 @@ export default defineConfig({
     "typescript/require-array-sort-compare": "off",
     "typescript/use-unknown-in-catch-callback-variable": "off",
     // Temporary: fixed rule by rule in the commits that follow.
-    "no-empty": "off",
     "no-unused-vars": "off",
   },
 });
