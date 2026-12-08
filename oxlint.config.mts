@@ -55,6 +55,5 @@ export default defineConfig({
     // Temporary: fixed rule by rule in the commits that follow.
     "no-empty": "off",
     "no-unused-vars": "off",
-    "react/button-has-type": "off",
   },
 });

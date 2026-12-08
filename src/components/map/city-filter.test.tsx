@@ -38,7 +38,9 @@ function Harness({
           onChange(next);
         }}
       />
-      <button onClick={() => setCity(null)}>external reset</button>
+      <button type="button" onClick={() => setCity(null)}>
+        external reset
+      </button>
     </>
   );
 }
