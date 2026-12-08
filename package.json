@@ -7,7 +7,7 @@
     "prebuild": "node scripts/build-sw.mjs && node scripts/build-docs-meta.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "eslint && oxlint .",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -44,6 +44,7 @@
     "vaul": "^1.1.2"
   },
   "devDependencies": {
+    "@cloudflare/oxlint-config": "^0.2.0",
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.2",
@@ -55,10 +56,12 @@
     "eslint": "^9",
     "eslint-config-next": "^16.4.2",
     "jsdom": "^29.1.1",
+    "oxlint": "^1.97.0",
     "prettier": "^3.6.2",
     "shadcn": "^4.10.0",
     "sharp": "^0.34.5",
     "tailwindcss": "^4",
+    "tsrs": "7.1.0-rc.1",
     "typescript": "^5",
     "vitest": "^4.1.9"
   }

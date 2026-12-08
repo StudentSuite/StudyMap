@@ -141,5 +141,5 @@ section of the [README](README.md) automatically.
 
 - No em dashes in any copy
 - Run `npm run dev` and verify your change on localhost before opening a PR
-- Before opening a PR, run what CI runs: `npm run lint`, `npx tsc --noEmit`, and `npm run test:unit` (add `npm run validate` too if you touched `data/`)
+- Before opening a PR, run what CI runs: `npm run lint`, `npx tsc --noEmit`, and `npm run test:unit` (add `npm run validate` too if you touched `data/`). `npm run lint` runs ESLint and then oxlint, and oxlint needs Node 22.18 or later
 - Questions: open an issue or email [studentsuite3@gmail.com](mailto:studentsuite3@gmail.com)
