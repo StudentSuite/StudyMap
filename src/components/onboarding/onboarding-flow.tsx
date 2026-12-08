@@ -160,7 +160,7 @@ export function OnboardingFlow({ next }: OnboardingFlowProps) {
   }
 
   function handleSkip() {
-    advance(null);
+    void advance(null);
   }
 
   function handleNext() {

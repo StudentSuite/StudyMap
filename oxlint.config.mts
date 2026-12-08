@@ -56,15 +56,5 @@ export default defineConfig({
     "no-empty": "off",
     "no-unused-vars": "off",
     "react/button-has-type": "off",
-    "typescript/no-floating-promises": "off",
   },
-  overrides: [
-    // The preset turns these back on per file type, so they are switched off again here.
-    {
-      files: ["**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}"],
-      rules: {
-        "typescript/no-floating-promises": "off",
-      },
-    },
-  ],
 });

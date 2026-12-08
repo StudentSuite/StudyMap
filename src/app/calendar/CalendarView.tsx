@@ -189,7 +189,7 @@ export function CalendarView() {
   useEffect(() => {
     const supabase = createClient();
     if (!supabase) return; // self-host / preview mode: no auth, no personal events
-    supabase.auth.getUser().then(({ data }) => setUser(data.user));
+    void supabase.auth.getUser().then(({ data }) => setUser(data.user));
     const {
       data: { subscription },
     } = supabase.auth.onAuthStateChange((_, session) => setUser(session?.user ?? null));
