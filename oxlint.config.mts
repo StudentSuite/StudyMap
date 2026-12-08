@@ -52,7 +52,5 @@ export default defineConfig({
     "typescript/no-unsafe-type-assertion": "off",
     "typescript/require-array-sort-compare": "off",
     "typescript/use-unknown-in-catch-callback-variable": "off",
-    // Temporary: fixed rule by rule in the commits that follow.
-    "no-unused-vars": "off",
   },
 });
