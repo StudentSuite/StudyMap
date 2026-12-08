@@ -20,9 +20,6 @@ export default defineConfig({
     curly: "off",
     "import/consistent-type-specifier-style": "off",
     "import/no-namespace": "off",
-    "no-constant-binary-expression": "off",
-    "no-control-regex": "off",
-    "no-undef": "off",
     "quality/no-array-filter-map": "off",
     "quality/no-chained-type-assertions": "off",
     "quality/no-conditional-empty-object-spread": "off",
@@ -31,7 +28,6 @@ export default defineConfig({
     "typescript/consistent-type-imports": "off",
     "unicorn/catch-error-name": "off",
     "unicorn/consistent-function-scoping": "off",
-    "unicorn/no-array-fill-with-reference-type": "off",
     "unicorn/numeric-separators-style": "off",
     "unicorn/prefer-at": "off",
     "unicorn/prefer-import-meta-properties": "off",
@@ -40,6 +36,11 @@ export default defineConfig({
     "unicorn/prefer-string-raw": "off",
     "unicorn/prefer-string-replace-all": "off",
     "unicorn/prefer-top-level-await": "off",
+    // These can point at real bugs. Off only because they fail today and have not been worked through.
+    "no-constant-binary-expression": "off",
+    "no-control-regex": "off",
+    "no-undef": "off",
+    "unicorn/no-array-fill-with-reference-type": "off",
     // Logging to the console is intentional here.
     "no-console": "off",
     // Type safety and framework rules, deferred: each finding needs its own decision.
