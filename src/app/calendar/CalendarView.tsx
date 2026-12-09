@@ -189,7 +189,7 @@ export function CalendarView() {
   useEffect(() => {
     const supabase = createClient();
     if (!supabase) return; // self-host / preview mode: no auth, no personal events
-    supabase.auth.getUser().then(({ data }) => setUser(data.user));
+    void supabase.auth.getUser().then(({ data }) => setUser(data.user));
     const {
       data: { subscription },
     } = supabase.auth.onAuthStateChange((_, session) => setUser(session?.user ?? null));
@@ -354,6 +354,7 @@ export function CalendarView() {
           stays visible while scrolling a long calendar page. */}
       <div className="sticky top-14 z-20 -mx-4 mb-6 flex items-center justify-between border-b border-border bg-background/95 px-4 py-2 backdrop-blur-sm supports-[backdrop-filter]:bg-background/80">
         <button
+          type="button"
           onClick={goBack}
           className="flex h-11 w-11 items-center justify-center rounded-lg border border-border hover:bg-muted transition-colors sm:h-9 sm:w-9"
           aria-label="Previous month"
@@ -364,6 +365,7 @@ export function CalendarView() {
           {MONTH_NAMES[month]} {year}
         </h2>
         <button
+          type="button"
           onClick={goForward}
           className="flex h-11 w-11 items-center justify-center rounded-lg border border-border hover:bg-muted transition-colors sm:h-9 sm:w-9"
           aria-label="Next month"

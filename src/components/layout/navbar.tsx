@@ -138,6 +138,7 @@ export function Navbar() {
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <button
+                type="button"
                 className={cn(
                   "inline-flex items-center gap-1 rounded-md px-3 py-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground",
                   secondaryNavLinks.some((l) => isActive(l.href)) &&
@@ -266,9 +267,10 @@ export function Navbar() {
                         Your account
                       </Link>
                       <button
+                        type="button"
                         onClick={() => {
                           setOpen(false);
-                          handleSignOut();
+                          void handleSignOut();
                         }}
                         className="flex items-center gap-2 rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground text-left"
                       >

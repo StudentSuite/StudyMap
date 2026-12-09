@@ -11,7 +11,6 @@ const { flyTo, fitBounds, setView, setMinZoom } = vi.hoisted(() => ({
 }));
 
 vi.mock("react-leaflet", async () => {
-  const React = await import("react");
   const map = {
     getBounds: () => ({
       getWest: () => -1,
