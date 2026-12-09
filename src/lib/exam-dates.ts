@@ -155,11 +155,27 @@ export const EXAM_EVENTS: ExamEvent[] = [
     results: "Mid-January 2027",
     resultsEstimated: true,
     confirmed: false,
+    archived: true,
     notes:
       "Exact paper dates publish in the official timetable. Certificates ship by end of March 2027.",
     source: {
       label: "Cambridge International: exam series and results",
       url: "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/",
+    },
+  },
+  {
+    id: "igcse-2027-06",
+    board: "IGCSE",
+    session: "June 2027 series",
+    examStart: "2027-04-26",
+    examEnd: "2027-06-11",
+    results: "2027-08-17",
+    confirmed: true,
+    notes:
+      "International series. Cambridge's final timetable (version 1) says it may change, and papers differ by zone, so check your own zone's timetable. Certificates are sent in late October 2027.",
+    source: {
+      label: "Cambridge International: key dates for the June 2027 series",
+      url: "https://www.cambridgeinternational.org/Images/766680-key-dates-for-june-2027-series-international-.pdf",
     },
   },
 ];
