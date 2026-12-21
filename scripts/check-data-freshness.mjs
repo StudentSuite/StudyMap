@@ -159,10 +159,23 @@ function checkDir(dataDir, today) {
       const lapseReason = cycleHasLapsed(record, today);
       if (lapseReason) {
         dated = true;
-        console.error(
-          `ERROR ${recordLoc}: ${lapseReason}; refresh this record for ${today}`,
-        );
-        totalErrors++;
+        const validTillCovers =
+          typeof record.valid_till === "string" &&
+          isRealIsoDate(record.valid_till) &&
+          record.valid_till >= today;
+        if (validTillCovers) {
+          // A current valid_till means the record was reviewed for this cycle;
+          // keep a warning so past-dated milestones still get refreshed.
+          console.warn(
+            `WARN  ${recordLoc}: ${lapseReason}; dates should be refreshed (covered by valid_till ${record.valid_till})`,
+          );
+          totalWarnings++;
+        } else {
+          console.error(
+            `ERROR ${recordLoc}: ${lapseReason}; refresh this record for ${today}`,
+          );
+          totalErrors++;
+        }
       }
 
       if (dated) datedRecords++;
