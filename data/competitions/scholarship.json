@@ -731,5 +731,62 @@
       "by": "yakew7",
       "on": "2026-11-26"
     }
+  },
+  {
+    "id": "ao-tea-ai-for-small-business-scholarship",
+    "name": "AO Tea AI for Small Business Scholarship",
+    "organizer": "AO Tea",
+    "organizer_url": "https://aotea.store/",
+    "category": "scholarship",
+    "subjects": [
+      "ai",
+      "business",
+      "essay"
+    ],
+    "description": "A free essay scholarship for enrolled university and college students aged 18 and over worldwide. Entrants write an 800 to 1,200 word English essay proposing one practical way a small online shop can use AI to grow sales or save time.",
+    "format": "online",
+    "age_min": 18,
+    "age_max": 99,
+    "participation": "individual",
+    "region": "international",
+    "fee": {
+      "amount": 0,
+      "currency": "EUR"
+    },
+    "prize": "EUR 1,000 award for the top essay.",
+    "official_url": "https://aotea.store/pages/ai-for-small-business-scholarship",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Entries open",
+        "date": "2026-12-21",
+        "type": "registration_open",
+        "timezone": "UTC+0",
+        "estimated": false,
+        "source_url": "https://aotea.store/pages/ai-for-small-business-scholarship"
+      },
+      {
+        "label": "Essay submission deadline",
+        "date": "2027-03-31",
+        "type": "deadline",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://aotea.store/pages/ai-for-small-business-scholarship"
+      },
+      {
+        "label": "Winner announced",
+        "date": "2027-04-30",
+        "type": "results",
+        "timezone": "UTC+1",
+        "estimated": false,
+        "source_url": "https://aotea.store/pages/ai-for-small-business-scholarship?round=current"
+      }
+    ],
+    "added_by": "shauryagangrade",
+    "verified": {
+      "by": "shauryagangrade",
+      "on": "2026-12-21"
+    },
+    "valid_till": "2027-06-21"
   }
 ]

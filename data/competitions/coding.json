@@ -1090,5 +1090,69 @@
       "on": "2026-11-26"
     },
     "valid_till": "2027-05-20"
+  },
+  {
+    "id": "yai-singapore",
+    "name": "YAI Singapore 2026/27",
+    "organizer": "Youth and Children Education Society (Singapore)",
+    "organizer_url": "https://ycess.com/",
+    "category": "coding",
+    "subjects": [
+      "ai",
+      "project hackathon"
+    ],
+    "description": "A youth AI project hackathon for students aged 7 to 24, with primary, secondary and university divisions judged separately. Teams of one to four build an AI project at home, submit it online, and finalists present at Demo Weekend in Singapore.",
+    "format": "hybrid",
+    "age_min": 7,
+    "age_max": 24,
+    "participation": "individual_or_team",
+    "region": "international",
+    "fee": {
+      "amount": 68,
+      "currency": "SGD"
+    },
+    "prize": "Up to 20 prizes across three divisions, S$35,550 in total prize value; the organiser decides the form of each prize.",
+    "official_url": "https://yai.sg/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Registration opens",
+        "date": "2026-10-19",
+        "type": "registration_open",
+        "timezone": "UTC+8",
+        "estimated": false,
+        "source_url": "https://yai.sg/"
+      },
+      {
+        "label": "Registration closes",
+        "date": "2027-01-02",
+        "type": "registration_close",
+        "timezone": "UTC+8",
+        "estimated": false,
+        "source_url": "https://yai.sg/"
+      },
+      {
+        "label": "Project submission deadline",
+        "date": "2027-01-09",
+        "type": "deadline",
+        "timezone": "UTC+8",
+        "estimated": false,
+        "source_url": "https://yai.sg/how-it-works/"
+      },
+      {
+        "label": "Demo Weekend finals in Singapore",
+        "date": "2027-01-31",
+        "type": "round",
+        "timezone": "UTC+8",
+        "estimated": false,
+        "source_url": "https://yai.sg/demo-weekend/"
+      }
+    ],
+    "added_by": "shauryagangrade",
+    "verified": {
+      "by": "shauryagangrade",
+      "on": "2026-12-21"
+    },
+    "valid_till": "2027-06-21"
   }
 ]
