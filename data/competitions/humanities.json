@@ -902,7 +902,7 @@
       "by": "yakew7",
       "on": "2026-09-24"
     },
-    "valid_till": "2026-12-20"
+    "valid_till": "2027-06-21"
   },
   {
     "id": "uk-linguistics-olympiad",
@@ -1185,5 +1185,54 @@
       "on": "2026-11-26"
     },
     "valid_till": "2027-05-26"
+  },
+  {
+    "id": "stepen-razvitiya-chinese-language-quiz-2026",
+    "name": "Free Online Chinese Language Quiz \"Jeopardy-Style Game\" for Grades 7-9 and Adults",
+    "organizer": "Educational Center \"Stepen Razvitiya\"",
+    "organizer_url": "https://forms.yandex.ru/u/6ae0c2be1f1eb5766b3ea30a/",
+    "category": "humanities",
+    "subjects": [
+      "chinese language",
+      "languages",
+      "quiz"
+    ],
+    "description": "A free online Chinese language quiz in a Jeopardy-style format for students in grades 7 to 9 and adults. Participants answer vocabulary and culture questions individually in Russian or Chinese.",
+    "format": "online",
+    "age_min": 12,
+    "age_max": 99,
+    "participation": "individual",
+    "region": "international",
+    "fee": {
+      "amount": 0,
+      "currency": "USD"
+    },
+    "prize": "No prizes listed; free participation quiz.",
+    "official_url": "https://forms.yandex.ru/u/6ae0c2be1f1eb5766b3ea30a/?lang=en",
+    "cycle_year": 2026,
+    "dates": [
+      {
+        "label": "Registration deadline (before event starts)",
+        "date": "2026-12-13",
+        "type": "registration_close",
+        "timezone": "UTC+3",
+        "estimated": false,
+        "source_url": "https://forms.yandex.ru/u/6ae0c2be1f1eb5766b3ea30a/?lang=en"
+      },
+      {
+        "label": "Online quiz (20:00-20:40 Moscow time)",
+        "date": "2026-12-13",
+        "type": "round",
+        "timezone": "UTC+3",
+        "estimated": false,
+        "source_url": "https://forms.yandex.ru/u/6ae0c2be1f1eb5766b3ea30a/?lang=ru"
+      }
+    ],
+    "added_by": "shauryagangrade",
+    "verified": {
+      "by": "shauryagangrade",
+      "on": "2026-12-21"
+    },
+    "valid_till": "2027-06-21"
   }
 ]
