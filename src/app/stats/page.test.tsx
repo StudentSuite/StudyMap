@@ -1,10 +1,16 @@
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 
 import StatsPage from "@/app/stats/page";
 import { getCompetitions } from "@/lib/competitions";
 import { getPlaces } from "@/lib/places";
 import { formatCount } from "@/lib/format";
+
+// Pin the logged months, so adding a new one does not break these tests.
+vi.mock("@/lib/traffic", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("@/lib/traffic")>();
+  return { ...actual, trafficMonths: actual.trafficMonths.slice(0, 2) };
+});
 
 afterEach(cleanup);
 
