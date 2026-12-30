@@ -772,5 +772,55 @@
       "on": "2026-11-26"
     },
     "valid_till": "2027-05-26"
+  },
+  {
+    "id": "prisma-art-prize",
+    "name": "Prisma Art Prize",
+    "organizer": "Il Varco srl",
+    "organizer_url": "https://www.prismaartprize.com/",
+    "category": "arts_design",
+    "subjects": [
+      "visual art",
+      "painting",
+      "drawing",
+      "engraving"
+    ],
+    "description": "An international art prize for paintings, drawings and engravings of any size and on any support, with no age or nationality limits. Entries are uploaded online as images, and a selection of Year 6 finalists is chosen for a group exhibition in Rome in May 2028 and the prize catalogue. Artists selected for the exhibition cover their own packaging, shipping, transport and customs costs.",
+    "format": "hybrid",
+    "age_min": 0,
+    "age_max": 99,
+    "participation": "individual",
+    "region": "international",
+    "fee": {
+      "amount": 34,
+      "currency": "EUR"
+    },
+    "prize": "EUR 500 for the 21st edition winner and three honourable mentions with interviews. A separate EUR 3,000 ARTup Prize is open to entrants from all four Year 6 calls, including non-finalists, who sign up on ARTup and register an artist signature free. Selected finalists are also considered for partner residencies, gallery exhibitions and the catalogue.",
+    "official_url": "https://www.prismaartprize.com/submit/",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Applications close (23:59 Rome time)",
+        "date": "2027-04-02",
+        "type": "deadline",
+        "timezone": "UTC+2",
+        "estimated": false,
+        "source_url": "https://www.prismaartprize.com/submit/"
+      },
+      {
+        "label": "21st edition winners announced",
+        "date": "2027-04-10",
+        "type": "results",
+        "timezone": "UTC+2",
+        "estimated": false,
+        "source_url": "https://www.prismaartprize.com/wp-content/uploads/2026/12/Prisma_21_Call_EN-2.pdf"
+      }
+    ],
+    "added_by": "shauryagangrade",
+    "verified": {
+      "by": "shauryagangrade",
+      "on": "2026-12-30"
+    },
+    "valid_till": "2027-04-30"
   }
 ]

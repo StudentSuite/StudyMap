@@ -913,5 +913,62 @@
       }
     ],
     "valid_till": "2027-05-26"
+  },
+  {
+    "id": "the-milton-review-essay-prize",
+    "name": "The Milton Review Essay Prize",
+    "organizer": "The Milton Review",
+    "organizer_url": "https://www.themiltonreview.net/about-me",
+    "category": "essay_writing",
+    "subjects": [
+      "economics",
+      "finance",
+      "essay writing"
+    ],
+    "description": "A free essay prize run by The Milton Review, an independent economics publication, for one 800 to 1,500 word article on economics, finance or business written for a general reader. Open to anyone aged 13 or older living in the United States, with parental permission required under 18. Every eligible entry is published under the writer's name after winners are announced and receives scores and a short comment.",
+    "format": "online",
+    "age_min": 13,
+    "age_max": 99,
+    "participation": "individual",
+    "region": "US",
+    "fee": {
+      "amount": 0,
+      "currency": "USD"
+    },
+    "prize": "USD 100 for first place (guaranteed). Second to fourth prizes of USD 50, USD 30 and USD 20 need at least 30, 36 and 40 eligible entries respectively and a score of at least 70.",
+    "official_url": "https://www.themiltonreview.net/post/essay-prize",
+    "cycle_year": 2027,
+    "dates": [
+      {
+        "label": "Submission deadline (23:59 Eastern Time)",
+        "date": "2027-01-31",
+        "type": "deadline",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://www.themiltonreview.net/essay-prize"
+      },
+      {
+        "label": "Winners announced",
+        "date": "2027-02-14",
+        "type": "results",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://www.themiltonreview.net/post/essay-prize"
+      },
+      {
+        "label": "Scores and comments emailed to eligible entrants",
+        "date": "2027-02-28",
+        "type": "results",
+        "timezone": "UTC-5",
+        "estimated": false,
+        "source_url": "https://www.themiltonreview.net/post/essay-prize"
+      }
+    ],
+    "added_by": "shauryagangrade",
+    "verified": {
+      "by": "shauryagangrade",
+      "on": "2026-12-30"
+    },
+    "valid_till": "2027-03-31"
   }
 ]
